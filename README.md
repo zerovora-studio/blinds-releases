@@ -1,12 +1,20 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="128" height="128" alt="Blinds icon">
+  <img src="docs/images/icon.png" width="96" height="96" alt="Blinds icon">
 </p>
 
 <h1 align="center">Blinds</h1>
 
+<p align="center"><sub>by <a href="https://github.com/zerovora-studio">Zerovora Studio</a></sub></p>
+
 <p align="center">
   Cover every screen with a realistic decoy in one keystroke, and get your work back with the next.<br>
-  No account, no installer. For Windows and macOS.
+  Nothing underneath is closed or paused. No account, no installer. For Windows and macOS.
+</p>
+
+<p align="center">
+  <a href="https://github.com/zerovora-studio/blinds-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/zerovora-studio/blinds-releases?color=2563eb"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20macOS%2012%2B-0f766e">
+  <a href="LICENSE.md"><img alt="License: Freeware" src="https://img.shields.io/badge/license-freeware-1e3a8a"></a>
 </p>
 
 <p align="center">
@@ -15,14 +23,6 @@
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="README.zh-CN.md">中文说明</a>
 </p>
-
----
-
-## Why
-
-Minimizing windows when someone walks by is slow, easy to get wrong, and looks suspicious.
-Blinds covers all your displays at once with something nobody looks at twice. Nothing underneath
-is closed or paused, so you pick up exactly where you left off.
 
 <p align="center">
   <img src="docs/images/hero.png" width="800" alt="Blinds lowering over a show that is playing, with the lock screen on the slats">
