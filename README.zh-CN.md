@@ -1,12 +1,20 @@
 <p align="center">
-  <img src="docs/images/icon.png" width="128" height="128" alt="Blinds 图标">
+  <img src="docs/images/icon.png" width="96" height="96" alt="Blinds 图标">
 </p>
 
 <h1 align="center">Blinds</h1>
 
+<p align="center"><sub>出品：<a href="https://github.com/zerovora-studio">Zerovora Studio</a></sub></p>
+
 <p align="center">
   一个快捷键，用逼真的假画面盖住所有屏幕；再按一次，工作原样回来。<br>
-  无需账号，免安装。支持 Windows 和 macOS。
+  下面的程序不会被关闭或暂停。无需账号，免安装。支持 Windows 和 macOS。
+</p>
+
+<p align="center">
+  <a href="https://github.com/zerovora-studio/blinds-releases/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/zerovora-studio/blinds-releases?color=2563eb"></a>
+  <img alt="平台" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20macOS%2012%2B-0f766e">
+  <a href="LICENSE.md"><img alt="许可：免费软件" src="https://img.shields.io/badge/license-freeware-1e3a8a"></a>
 </p>
 
 <p align="center">
@@ -15,13 +23,6 @@
   <a href="CHANGELOG.md">更新日志</a> ·
   <a href="README.md">English</a>
 </p>
-
----
-
-## 为什么需要它
-
-有人走过来时手忙脚乱地最小化窗口，又慢又容易漏，还显得心虚。Blinds 一次盖住所有屏幕，
-换上一个没人会多看一眼的画面。下面的程序不会被关闭或暂停，收起就能接着工作。
 
 <p align="center">
   <img src="docs/images/hero.png" width="800" alt="百叶窗正盖住正在播放的剧，叶片上是锁屏画面">
@@ -73,7 +74,7 @@
 Blinds 不收集任何数据。设置只保存在本机：`%APPDATA%\Blinds`（Windows）或
 `~/Library/Preferences/com.zerovora.blinds.plist`（macOS），删除即可彻底卸载。详见 [隐私政策](PRIVACY.md)。
 
-## 许可
+## 许可证
 
 免费软件，可在你自己的任意多台电脑上用于个人或工作。非开源，不允许转载分发、修改或出售。
 详见 [许可协议](LICENSE.md)（以英文版为准）。
