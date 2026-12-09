@@ -30,7 +30,7 @@
 
 ## Features
 
-- **Three triggers**: a shortcut (`Shift + ~` by default), a hot corner, or a few minutes away from the keyboard.
+- **Three triggers**: a shortcut (`Ctrl + ~` by default; `⌃ ~` on a Mac), a hot corner, or a few minutes away from the keyboard.
 - **Eight decoy screens**: system update, disk check, security scan, spreadsheet, build log, system crash, empty desktop and lock screen (both using your wallpaper). Or any image.
 - **Hard to dismiss**: clicks and `Alt + F4` / `⌘Q` are ignored. An optional PIN keeps others from raising the blinds.
 - **Sound control**: keep, mute, or pause playing media. Everything resumes when the blinds go up.
@@ -47,8 +47,8 @@ click **More info → Run anyway** (the app isn't code-signed yet). Nothing else
 Applications. On first launch, allow it in **System Settings → Privacy & Security → Open Anyway**.
 No special permissions are needed.
 
-A welcome window helps you choose a language and get started. To update, use
-**Settings → About → Check for updates** and replace the app; your settings are kept.
+A welcome window helps you choose a language and get started. Blinds updates itself: when a new
+version is out, **Update Now** installs it and restarts the app, and your settings are kept.
 
 ## Usage
 
@@ -67,7 +67,7 @@ open **Settings**:
 
 **Forgot your PIN?** Lock the computer and sign back in (`Win + L` / `⌃⌘Q`). The blinds go up.
 
-**Can't type `~`?** Blinds owns that shortcut while it runs. Record a different one in Settings.
+**Another app needs `Ctrl + ~`?** Blinds owns its shortcut while it runs, so VS Code's terminal toggle (`Ctrl + `` ` ``) won't reach it. Record a different shortcut in Settings.
 
 **Portable mode?** Put an empty file named `portable` next to `Blinds.exe`. Settings are then kept
 in a `Blinds Data` folder beside it.
@@ -77,7 +77,8 @@ in a `Blinds Data` folder beside it.
 ## Privacy
 
 Blinds collects nothing. Settings stay on your computer in `%APPDATA%\Blinds` (Windows) or
-`~/Library/Preferences/com.zerovora.blinds.plist` (macOS); delete them to uninstall completely.
+`~/Library/Preferences/com.zerovora.blinds.plist` and `~/Library/Application Support/Blinds`
+(macOS); delete them to uninstall completely.
 See the [Privacy Policy](PRIVACY.md).
 
 ## License

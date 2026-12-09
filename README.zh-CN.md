@@ -30,7 +30,7 @@
 
 ## 功能
 
-- **三种放下方式**：快捷键（默认 `Shift + ~`）、触发角，或离开几分钟自动放下。
+- **三种放下方式**：快捷键（默认 `Ctrl + ~`，Mac 上是 `⌃ ~`）、触发角，或离开几分钟自动放下。
 - **八种假画面**：系统更新、磁盘检查、安全扫描、电子表格、编译日志、系统崩溃、空白桌面和锁屏（后两种用你的壁纸），也可以用任意图片。
 - **不易被关闭**：点击、`Alt + F4`、`⌘Q` 都无效；可设置 PIN，别人无法收起。
 - **声音控制**：保持、静音，或暂停正在播放的媒体，收起后全部恢复。
@@ -46,7 +46,7 @@
 **macOS 12+**（M 系列和 Intel）：打开 [Blinds.dmg](https://github.com/zerovora-studio/blinds-releases/releases/latest/download/Blinds.dmg)，把 Blinds 拖进“应用程序”。
 第一次打开时在 **系统设置 → 隐私与安全性 → 仍要打开** 里允许。不需要任何特殊权限。
 
-首次启动会有欢迎窗口，可以选择语言。更新：**设置 → 关于 → 检查更新**，下载后替换即可，设置会保留。
+首次启动会有欢迎窗口，可以选择语言。Blinds 会自己更新：有新版本时点 **立即更新**，装好后自动重新打开，设置会保留。
 
 ## 使用
 
@@ -63,7 +63,7 @@
 
 **忘记 PIN？** 锁定电脑再重新登录（`Win + L` / `⌃⌘Q`），百叶窗就会收起。
 
-**打不出 `~`？** Blinds 运行时占用这个快捷键，可以在设置里换一个。
+**别的软件也要用 `Ctrl + ~`？** Blinds 运行时占用它的快捷键，比如 VS Code 的终端开关（`Ctrl + `` ` ``）就会失效，可以在设置里换一个。
 
 **便携模式？** 在 `Blinds.exe` 旁边放一个名为 `portable` 的空文件，设置会保存在旁边的 `Blinds Data` 文件夹里。
 
@@ -72,7 +72,7 @@
 ## 隐私
 
 Blinds 不收集任何数据。设置只保存在本机：`%APPDATA%\Blinds`（Windows）或
-`~/Library/Preferences/com.zerovora.blinds.plist`（macOS），删除即可彻底卸载。详见 [隐私政策](PRIVACY.md)。
+`~/Library/Preferences/com.zerovora.blinds.plist` 和 `~/Library/Application Support/Blinds`（macOS），删除即可彻底卸载。详见 [隐私政策](PRIVACY.md)。
 
 ## 许可证
 

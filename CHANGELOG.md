@@ -2,7 +2,10 @@
 
 All notable changes to Blinds are documented here. The project follows [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [1.0.3] — 2026-12-09
+
+- The default shortcut is now Ctrl + ~ (⌃ ~ on a Mac). A shortcut you picked yourself stays.
+- A new, clearer PIN window, with one box per digit.
 
 ## [1.0.2] — 2026-12-09
 
